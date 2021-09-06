@@ -1,3 +1,4 @@
-\begin{equation}
-alpha
-\end{equation}
+# Basic Problem
+# Questions and Ideas
+# Review of papers
+
