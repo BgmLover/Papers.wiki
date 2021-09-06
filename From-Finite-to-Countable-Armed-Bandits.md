@@ -23,3 +23,4 @@ This order is the same as MAB for the simple intuition:
 
 ## Technique
 * Doob’s Optional Stopping Theorem (under certain conditions, the expected value of a martingale at a stopping time is equal to its initial expected value): construct a martingale to prove the lower bound on the true negative rate
+* KL-divergence
