@@ -32,6 +32,6 @@ This order is the same as MAB for the simple intuition:
 ## Any extension or idea?
 * efficient sample: instead of discarding 2 arms, just discard 1 and pick a new arm. It can avoid some waste, but basically, it seems doesn't affect the order(you will discard a pair because you cannot distinguish the samples, but the number of such homogeneous pairs is only a geometric r.v., which means that it is likely to be a constant, therefore doesn't affect the order). And you have to deal with the issues of dependence epochs.
 
-* extend to K types: what's the difference?
+* extend to K types: what's the difference? multi-classification, clustering, how many arms do I need to pick 
 
 * more analysis of UCB and Tompsom sampling
