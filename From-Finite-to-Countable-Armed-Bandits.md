@@ -24,3 +24,12 @@ This order is the same as MAB for the simple intuition:
 ## Technique
 * Doob’s Optional Stopping Theorem (under certain conditions, the expected value of a martingale at a stopping time is equal to its initial expected value): construct a martingale, first show that the mean of $W_n$ equals $W_1$, then apply the Markov inequality to prove the lower bound on the true negative rate
 * KL-divergence: common methods used to prove lower bound of MAB, see the book Bandit Algorithm
+
+## How to comment on this paper?
+* well, I think it is basically geometric r.v. + MAB
+* solid foundation of math part
+
+## Any extension or idea?
+* efficient sample: instead of discarding 2 arms, just discard 1 and pick a new arm. It can avoid some waste, but basically, it seems doesn't affect the order(you will discard a pair because you cannot distinguish the samples, but the number of such homogeneous pairs is only a geometric r.v., which means that it is likely to be a constant, therefore doesn't affect the order). And you have to deal with the issues of dependence epochs.
+
+* extend to K types: what's the difference?
