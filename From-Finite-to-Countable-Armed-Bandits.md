@@ -22,5 +22,5 @@ This order is the same as MAB for the simple intuition:
 * so essentially, this analysis follows the previous order 
 
 ## Technique
-* Doob’s Optional Stopping Theorem (under certain conditions, the expected value of a martingale at a stopping time is equal to its initial expected value): construct a martingale to prove the lower bound on the true negative rate
-* KL-divergence
+* Doob’s Optional Stopping Theorem (under certain conditions, the expected value of a martingale at a stopping time is equal to its initial expected value): construct a martingale, first show that the mean of $W_n$ equals $W_1$, then apply the Markov inequality to prove the lower bound on the true negative rate
+* KL-divergence: common methods used to prove lower bound of MAB, see the book Bandit Algorithm
